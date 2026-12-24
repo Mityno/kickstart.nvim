@@ -10,7 +10,7 @@ local editor_icon_table = {
   xcode = 'https://logodix.com/logo/1977827.png',
   word = 'https://logodix.com/logo/47195.png',
   intellij = 'https://logodix.com/logo/1773394.png',
-  zed = 'https://zed.dev/_next/static/media/preview-app-logo.0nw_0ukesh~lr.png',
+  zed = 'https://zed.dev/_next/static/media/preview-app-logo.21jb2eaq0qsn5.png',
   sublimetext = 'https://www.sublimehq.com/images/sublime_text.png',
   cursor = 'https://i0.wp.com/kickiniteasy.com/wp-content/uploads/2023/08/cursor-ide-logo.jpeg?fit=150%2C150&ssl=1',
 }
@@ -24,7 +24,7 @@ for k, _ in pairs(editor_icon_table) do
 end
 
 -- Pick a random editor name and icon
-math.randomseed() -- required to generate an actually random number
+math.randomseed(os.time()) -- required to generate an actually random number
 local random_index = math.random(#editor_name_array)
 local random_editor_name = editor_name_array[random_index]
 local random_editor_icon = editor_icon_table[random_editor_name]
